@@ -1,17 +1,40 @@
 # Monorepo Template
 
-`TypeScript 7 + pnpm workspaces + Turborepo` によるモノレポテンプレート。
+`TypeScript 7 + Vite+ + pnpm workspaces + Turborepo` によるモノレポテンプレート。
 pnpmとnodeのバージョンは `mise` で管理しています。
+
+## Create a New Project
+
+### Using `curl` (Recommended)
+
+tarball 展開（`.git` なし）→ `@acme` スコープ置換 → `infra/sst.config.ts` のアプリ名更新 → `git init` まで自動で行います。
+
+```bash
+# プロジェクト名を指定して作成（@acme は @my-app に自動置換）
+curl -fsSL https://raw.githubusercontent.com/hideuch/monorepo-template/main/scripts/create.sh | sh -s -- my-app
+
+# ワークスペーススコープを明示指定
+curl -fsSL https://raw.githubusercontent.com/hideuch/monorepo-template/main/scripts/create.sh | sh -s -- my-app --scope @my-org
+
+# 対話形式でプロジェクト名・スコープを入力
+curl -fsSL https://raw.githubusercontent.com/hideuch/monorepo-template/main/scripts/create.sh | sh
+```
+
+### Using `giget` (`pnpx` / `npx`)
+
+```bash
+pnpx giget@latest gh:hideuch/monorepo-template my-app
+```
 
 ## Tech Stack
 
-| Layer    | Technology                                 |
-| -------- | ------------------------------------------ |
-| Frontend | TanStack Start (React SPA)                 |
-| Backend  | Hono                                       |
-| UI       | shadcn/ui + Tailwind CSS v4                |
-| Infra    | SST v4 + Cloudflare                        |
-| Tools    | Oxlint, Oxfmt, Vitest, Storybook, Lefthook |
+| Layer    | Technology                                         |
+| -------- | -------------------------------------------------- |
+| Frontend | TanStack Start (React SPA)                         |
+| Backend  | Hono                                               |
+| UI       | shadcn/ui + Tailwind CSS v4                        |
+| Infra    | SST v4 + Cloudflare                                |
+| Tools    | Vite+ (Oxlint, Oxfmt, Vitest), Storybook, Lefthook |
 
 ## Structure
 
