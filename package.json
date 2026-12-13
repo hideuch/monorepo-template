@@ -2,13 +2,13 @@
   "scripts": {
     "build": "turbo build",
     "typecheck": "turbo typecheck",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage",
-    "format": "oxfmt --check README.md package.json pnpm-workspace.yaml turbo.json vitest.config.ts knip.json renovate.json lefthook.yml dependency-cruiser.config.cjs .github && turbo format",
-    "format:fix": "oxfmt --write README.md package.json pnpm-workspace.yaml turbo.json vitest.config.ts knip.json renovate.json lefthook.yml dependency-cruiser.config.cjs .github && turbo format:fix",
-    "lint": "oxlint vitest.config.ts dependency-cruiser.config.cjs && turbo lint",
-    "lint:fix": "oxlint --fix vitest.config.ts dependency-cruiser.config.cjs && turbo lint:fix",
+    "test": "vp test run",
+    "test:watch": "vp test",
+    "test:coverage": "vp test run --coverage",
+    "format": "vp fmt --check README.md package.json pnpm-workspace.yaml turbo.json vite.config.ts vitest.config.ts knip.json renovate.json lefthook.yml dependency-cruiser.config.cjs .github && turbo format",
+    "format:fix": "vp fmt --write README.md package.json pnpm-workspace.yaml turbo.json vite.config.ts vitest.config.ts knip.json renovate.json lefthook.yml dependency-cruiser.config.cjs .github && turbo format:fix",
+    "lint": "vp lint vite.config.ts vitest.config.ts dependency-cruiser.config.cjs && turbo lint",
+    "lint:fix": "vp lint --fix vite.config.ts vitest.config.ts dependency-cruiser.config.cjs && turbo lint:fix",
     "knip": "knip",
     "deps:check": "dependency-cruiser --config dependency-cruiser.config.cjs apps/bff/src",
     "check": "pnpm format && pnpm lint && pnpm typecheck && pnpm test && pnpm knip && pnpm deps:check",
@@ -23,10 +23,9 @@
     "dependency-cruiser": "catalog:",
     "knip": "catalog:",
     "lefthook": "catalog:",
-    "oxfmt": "catalog:",
-    "oxlint": "catalog:",
-    "turbo": "^2.7.2",
+    "turbo": "^2.11.14",
+    "vite-plus": "catalog:",
     "vitest": "catalog:"
   },
-  "packageManager": "pnpm@11.20.0"
+  "packageManager": "pnpm@12.29.0"
 }

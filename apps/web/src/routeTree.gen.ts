@@ -25,7 +25,7 @@ const UiIndexRoute = UiIndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/ui': typeof UiIndexRoute
+  '/ui/': typeof UiIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -38,7 +38,7 @@ export interface FileRoutesById {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/ui'
+  fullPaths: '/' | '/ui/'
   fileRoutesByTo: FileRoutesByTo
   to: '/' | '/ui'
   id: '__root__' | '/' | '/ui/'
@@ -61,7 +61,7 @@ declare module '@tanstack/react-router' {
     '/ui/': {
       id: '/ui/'
       path: '/ui'
-      fullPath: '/ui'
+      fullPath: '/ui/'
       preLoaderRoute: typeof UiIndexRouteImport
       parentRoute: typeof rootRouteImport
     }

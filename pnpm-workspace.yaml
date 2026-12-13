@@ -20,6 +20,16 @@ minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
   - "@effect/*"
   - effect
+  - vite-plus
+  - "@voidzero-dev/*"
+  - oxlint
+  - "@oxlint/*"
+  - tsrs
+  - "@tsrs/*"
+  - oxfmt
+  - "@oxfmt/*"
+  - vitest
+  - "@vitest/*"
 blockExoticSubdeps: true
 
 peerDependencyRules:
@@ -27,19 +37,22 @@ peerDependencyRules:
     typescript: "7"
 
 catalog:
-  "@cloudflare/vitest-pool-workers": 0.20.1
-  "@cloudflare/workers-types": 5.20260730.1
-  "@effect/vitest": 4.0.0-beta.103
-  "@swc/core": 1.15.47
-  "@vitest/browser-playwright": 4.1.10
-  "@vitest/coverage-istanbul": 4.1.10
-  dependency-cruiser: 18.1.1
-  effect: 4.0.0-beta.103
-  knip: 6.31.0
-  lefthook: 2.1.10
-  oxfmt: 0.62.0
-  oxlint: 1.77.0
-  sst: 4.17.1
+  "@cloudflare/vitest-plugin": 1.11.3
+  "@cloudflare/workers-types": 5.20261210.1
+  "@effect/vitest": 4.2.1
+  "@swc/core": 1.16.30
+  "@vitest/browser-playwright": 5.1.2
+  "@vitest/coverage-istanbul": 5.1.2
+  dependency-cruiser: 18.9.1
+  effect: 4.2.1
+  knip: 6.55.0
+  lefthook: 2.3.2
+  sst: 4.17.2
   typescript: 7.0.2
-  vitest: 4.1.10
-  wrangler: 4.118.0
+  vitest: 5.1.2
+  wrangler: 4.173.1
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
+  vite-plus: 1.10.0
+overrides:
+  vite@*: "catalog:"
+  vitest@*: "catalog:"

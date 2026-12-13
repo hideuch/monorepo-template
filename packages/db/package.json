@@ -12,26 +12,24 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "format": "oxfmt --check",
-    "format:fix": "oxfmt --write",
-    "lint": "oxlint",
-    "lint:fix": "oxlint --fix",
+    "format": "vp fmt --check",
+    "format:fix": "vp fmt --write",
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
     "generate": "drizzle-kit generate",
-    "migrate": "tsx src/migrate.ts"
+    "migrate": "vpx src/migrate.ts"
   },
   "dependencies": {
-    "drizzle-orm": "^0.45.2"
+    "drizzle-orm": "^0.45.4"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "catalog:",
-    "@libsql/client": "^0.17.3",
-    "@types/node": "^24.10.4",
-    "drizzle-kit": "^0.31.10",
-    "oxfmt": "catalog:",
-    "oxlint": "catalog:",
-    "tsx": "^4.21.0",
+    "@libsql/client": "^0.18.0",
+    "@types/node": "^24.19.5",
+    "drizzle-kit": "^0.31.11",
     "typescript": "catalog:",
+    "vite-plus": "catalog:",
     "wrangler": "catalog:"
   },
-  "packageManager": "pnpm@11.20.0"
+  "packageManager": "pnpm@12.29.0"
 }

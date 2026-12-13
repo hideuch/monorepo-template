@@ -3,15 +3,16 @@
   "ignore": [
     "infra/src/config/env.ts",
     "packages/common/src/utils/index.ts",
+    "packages/ui/index.html",
     "packages/ui/src/components/index.ts"
   ],
   "ignoreDependencies": ["@swc/core"],
   "workspaces": {
-    "apps/bff": {
-      "ignoreDependencies": ["cloudflare"]
-    },
     "apps/web": {
       "ignoreDependencies": ["wrangler"]
+    },
+    "packages/db": {
+      "entry": ["bin/local-seed.ts", "src/migrate.ts"]
     },
     "infra": {
       "ignoreDependencies": ["@cloudflare/workers-types"]
